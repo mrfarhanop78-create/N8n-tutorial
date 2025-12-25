@@ -1,0 +1,13 @@
+{
+"name": "non-on-render"
+
+"private": true,
+
+"engines" ("node": "18"),
+
+"version": "10.0"
+
+"scripts" ("start":"nan start"),
+
+"dependencies" ("8": "1.0.0")
+}
